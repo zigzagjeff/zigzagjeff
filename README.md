@@ -1,6 +1,6 @@
 ## Hi, I'm Jeff Long
 
-AI engineer in Des Moines, Iowa. I build Python, data and LLM-agent systems, and make them usable by the people who run them.
+AI engineer in Des Moines, Iowa. I design and direct AI systems (agent fleets, data pipelines, evals) and make them usable by the people who run them. AI coding agents write the code; I architect, review and ship it.
 
 Before AI, I spent 27 years in public education, first as a para-educator, then as a certificated teacher: kindergartners singing, immigrant 4th graders learning English, high schoolers writing essays. I was in Albania when ChatGPT launched in December 2022 and haven't stopped building since.
 
@@ -17,9 +17,10 @@ Before AI, I spent 27 years in public education, first as a para-educator, then 
 ### In private repos (happy to walk through any of them)
 
 - A multi-agent system on self-hosted Linux servers that designs and runs its own experiments. Its agent fleet matched the best-known result on an open circle-packing problem from Google DeepMind's AlphaEvolve set in four days.
-- Speech pipelines: multi-pass local Whisper transcription with a Python correction pass and SRT/VTT export, and a real-time voice agent (Voxtral speech recognition, an LLM, text-to-speech) with measured latency and cost per minute.
-- A machine-translation publishing pipeline for a 19th-century Greek text: AI first draft, human verification, and a Python build layer that produces spec-validated EPUBs for Amazon KDP and Payhip ([Salos Press](https://salospress.com)).
+- Speech pipelines: multi-pass local Whisper transcription with a correction pass and SRT/VTT export, and a real-time voice agent (Voxtral speech recognition, an LLM, text-to-speech) with measured latency and cost per minute.
+- A machine-translation publishing pipeline for a 19th-century Greek text: AI first draft, human verification, and a build layer that produces spec-validated EPUBs for Amazon KDP and Payhip ([Salos Press](https://salospress.com)).
 
-### Stack
+### How I work
 
-Python · SQL · PostgreSQL · Neo4j · LLMs (Claude, Mistral, DeepSeek, GLM) · AI agents · RAG · MCP · LLM evals · Whisper · Docker · Linux · Git and CI · Rails
+AI-directed development: Claude Code and other coding agents, steered by specs and checked by review sub-agents, linters and CI gates.
+LLMs (Claude, Mistral, DeepSeek, GLM) · AI agents · RAG · MCP · LLM evals · PostgreSQL · Neo4j · Whisper · Docker · Linux
